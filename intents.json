@@ -1,0 +1,1093 @@
+{
+    "intents": [
+      {
+        "tag": "greeting",
+        "patterns": [
+          "Hi there",
+          "Hello",
+          "Good morning",
+          "Good afternoon",
+          "Hey",
+          "Greetings",
+          "Good day",
+          "Morning",
+          "Afternoon",
+          "Evening",
+          "Hi bot",
+          "Hey there",
+          "Hello bot",
+          "Hi HR assistant",
+          "Hello there",
+          "Nice to meet you",
+          "Howdy",
+          "What's up",
+          "Hey HR bot",
+          "Starting conversation"
+        ],
+        "responses": [
+          "Hello and welcome to TechInnovate! How can I assist you today?",
+          "Hi there! I'm your HR virtual assistant. What can I help you with?",
+          "Welcome! I'm here to help with any HR or onboarding questions you might have.",
+          "Good day! How can I support you with your HR inquiries?",
+          "Hello! I'm your TechInnovate HR guide. What information do you need?",
+          "Hi there! Welcome to our team. How can I assist you today?",
+          "Greetings and welcome! How may I help you with your HR questions?",
+          "Hello! I'm here to make your onboarding experience smooth. What do you need help with?",
+          "Welcome to TechInnovate! I'm your HR assistant. How can I support you today?",
+          "Hi! I'm here to answer any HR-related questions you might have as a new intern."
+        ]
+      },
+      {
+        "tag": "introduction",
+        "patterns": [
+          "Who are you",
+          "What do you do",
+          "What is your purpose",
+          "How can you help me",
+          "Tell me about yourself",
+          "What's your role",
+          "What can you do",
+          "Explain what you do",
+          "What are you",
+          "What's your function",
+          "How do you work",
+          "What should I use you for",
+          "What are you capable of",
+          "What's your job",
+          "Tell me what you do"
+        ],
+        "responses": [
+          "I'm the TechInnovate HR Assistant, designed to help new interns navigate company policies, answer HR questions, and support your onboarding process.",
+          "I'm your virtual HR guide at TechInnovate. I can provide information about company policies, training schedules, benefits, and other HR-related topics.",
+          "I'm an AI assistant created to help new TechInnovate interns find HR information quickly and easily. Feel free to ask me about any company policies or procedures.",
+          "My purpose is to make your onboarding experience at TechInnovate smoother by answering HR-related questions and pointing you to important resources.",
+          "I'm here to assist with all your HR inquiries at TechInnovate, from benefits information to training schedules and company policies."
+        ]
+      },
+      {
+        "tag": "company_info",
+        "patterns": [
+          "Tell me about the company",
+          "What does TechInnovate do",
+          "",
+          "When was the company founded",
+          "How big is the company",
+          "What's the company mission",
+          "What products does the company make",
+          "Tell me about our services",
+          "What industry are we in",
+          "Who are our competitors",
+          "How many employees work here",
+          "Where are company offices located",
+          "Company structure",
+          "What's our market position"
+        ],
+        "responses": [
+          "TechInnovate is a leading IT solutions provider founded in 2010. We specialize in cloud computing, AI solutions, and custom software development with over 1,500 employees across 5 global offices.",
+          "Our company was established in 2010 and has grown to become a key player in enterprise software solutions, cloud services, and AI implementation strategies.",
+          "TechInnovate is driven by our mission to transform businesses through innovative technology solutions. Our core values include innovation, integrity, excellence, and customer focus.",
+          "We are a global IT company specializing in enterprise software, cloud migration, and AI solutions. Our headquarters is in San Francisco with offices in New York, London, Singapore, and Bangalore.",
+          "TechInnovate provides cutting-edge technology solutions to Fortune 500 companies across finance, healthcare, retail, and manufacturing sectors. We're known for our innovative approach to complex IT challenges."
+        ]
+      },
+      {
+        "tag": "onboarding_process",
+        "patterns": [
+          "What's the onboarding process",
+          "Explain onboarding",
+          "Onboarding steps",
+          "What happens during onboarding",
+          "How long is onboarding",
+          "When does onboarding start",
+          "Onboarding schedule",
+          "What do I need for onboarding",
+          "First day onboarding",
+          "Onboarding documents required",
+          "What to expect during onboarding",
+          "Onboarding checklist",
+          "Who leads the onboarding",
+          "Onboarding activities",
+          "Orientation process"
+        ],
+        "responses": [
+          "The onboarding process at TechInnovate takes 2 weeks. It includes orientation (day 1), HR policy review (day 2), team introductions (day 3), systems training (days 4-7), and role-specific training (days 8-10).",
+          "Your onboarding begins on your first day with company orientation. The process includes paperwork completion, IT setup, team introductions, and role-specific training spread across two weeks.",
+          "TechInnovate's onboarding includes: Day 1 - Welcome and orientation; Days 2-3 - HR policies and company culture; Days 4-5 - IT systems access; Days 6-10 - Department-specific training and project introductions.",
+          "Our onboarding process is comprehensive and takes 10 business days. You'll need to bring identification documents on day one. The HR team will guide you through company policies, while your team lead will oversee technical training.",
+          "Onboarding starts on your first day and continues for two weeks. You'll meet with HR, IT, your manager, and team members. Training includes company systems, processes, and role-specific tools and technologies."
+        ]
+      },
+      {
+        "tag": "first_day",
+        "patterns": [
+          "What should I do on my first day",
+          "First day instructions",
+          "What happens on day one",
+          "First day schedule",
+          "What time should I arrive on first day",
+          "First day orientation",
+          "What to bring on first day",
+          "First day expectations",
+          "Where do I go on my first day",
+          "First day check-in process",
+          "What to wear on first day",
+          "First day meetings",
+          "Who will I meet on first day",
+          "First day paperwork",
+          "First day lunch"
+        ],
+        "responses": [
+          "On your first day, please arrive at 9:00 AM at the reception desk. Bring your ID, banking details, and tax forms. You'll attend orientation at 9:30 AM, meet your team at 11:00 AM, and have lunch with your manager at 12:30 PM.",
+          "Your first day starts at 9:00 AM. Please bring identification documents and banking information. Dress code is smart casual. You'll meet the HR team, complete paperwork, get your equipment, and join a welcome lunch.",
+          "First day schedule: 9:00 AM - Reception check-in; 9:30 AM - HR welcome; 10:30 AM - IT setup; 12:00 PM - Team lunch; 1:30 PM - Manager meeting; 3:00 PM - Company overview; 4:30 PM - Q&A session.",
+          "On day one, arrive at the main lobby by 9:00 AM in business casual attire. Bring your ID and completed new hire forms. You'll receive your laptop, access badge, and welcome kit before joining the orientation session.",
+          "Your first day begins with check-in at reception at 8:45 AM. Bring identification documents. You'll meet your HR partner, complete paperwork, set up your workstation, and be introduced to your team members and manager."
+        ]
+      },
+      {
+        "tag": "dress_code",
+        "patterns": [
+          "What's the dress code",
+          "How should I dress",
+          "Is there a dress code",
+          "What should I wear",
+          "Dress code policy",
+          "Are jeans allowed",
+          "Can I wear casual clothes",
+          "Formal or casual dress",
+          "Office attire guidelines",
+          "Is there a uniform",
+          "Acceptable work clothes",
+          "Dress code for interns",
+          "Can I wear t-shirts",
+          "Professional attire requirements",
+          "Dress down days"
+        ],
+        "responses": [
+          "TechInnovate has a business casual dress code. Jeans are acceptable when paired with professional tops. T-shirts with appropriate graphics or plain designs are fine. No athletic wear, torn clothing, or flip-flops please.",
+          "Our dress code is business casual. This includes slacks, khakis, jeans (no rips), collared shirts, blouses, sweaters, and closed-toe shoes. We have casual Fridays when more relaxed attire is welcome.",
+          "The company follows a smart casual dress code. Professional-looking jeans, button-downs, blouses, polos, and neat t-shirts are acceptable. Save shorts and flip-flops for our monthly casual days.",
+          "TechInnovate embraces contemporary tech culture with a relaxed dress code. Clean, professional-looking casual wear is acceptable, though client-facing roles may require more formal attire for meetings.",
+          "Our dress code is flexible but professional. Typical attire includes casual pants or jeans without rips, comfortable but neat tops, and business casual footwear. Team-building days often feature company t-shirts."
+        ]
+      },
+      {
+        "tag": "working_hours",
+        "patterns": [
+          "What are the working hours",
+          "Office hours",
+          "When do we start work",
+          "What time does work end",
+          "Work schedule",
+          "Flexible hours policy",
+          "Core working hours",
+          "Can I work from home",
+          "Remote work policy",
+          "Hybrid work schedule",
+          "Work timing flexibility",
+          "Is overtime expected",
+          "Do we work weekends",
+          "What's the work week like",
+          "Standard hours per week"
+        ],
+        "responses": [
+          "Standard working hours are 9:00 AM to 6:00 PM, Monday through Friday. We offer flexible schedules with core hours from 10:00 AM to 4:00 PM when everyone should be available for meetings and collaboration.",
+          "TechInnovate operates on a hybrid model. Office days are Tuesday through Thursday (9:00 AM - 5:30 PM), with Monday and Friday as optional remote work days. Core collaboration hours are 10:00 AM to 3:00 PM.",
+          "Our work week is 40 hours, typically 9:00 AM to 5:00 PM. We offer flexible start times between 8:00 AM and 10:00 AM with corresponding end times. Some teams have specific schedule requirements based on project needs.",
+          "Standard hours are 9:00 AM to 6:00 PM with a one-hour lunch break. We have a hybrid work policy allowing 2 days of remote work per week after completing the initial training period of one month.",
+          "We follow flexible working hours with core time from 10:00 AM to 3:00 PM when all team members should be available. Most employees work 8-hour days between 8:00 AM and 7:00 PM based on their preference and team requirements."
+        ]
+      },
+      {
+        "tag": "training_schedule",
+        "patterns": [
+          "When is my training",
+          "Training schedule",
+          "Training program details",
+          "When does training start",
+          "How long is the training",
+          "Tell me about intern training",
+          "Training sessions timing",
+          "Technical training schedule",
+          "What training will I receive",
+          "Training calendar",
+          "Are training sessions mandatory",
+          "Where is training held",
+          "Online or in-person training",
+          "Training materials"
+        ],
+        "responses": [
+          "Intern training begins on your second day and runs for 3 weeks. Technical sessions are from 9:30 AM to 12:30 PM, followed by practical workshops from 2:00 PM to 5:00 PM. All sessions are mandatory and held in Training Room A.",
+          "Your training schedule includes: Week 1 - Company systems and basic skills; Week 2 - Department-specific tools; Week 3 - Project methodology. Sessions run daily from 9:00 AM to 4:00 PM with breaks.",
+          "Training combines online modules (self-paced during mornings) and instructor-led sessions (afternoons from 1:00 PM to 4:00 PM). The program lasts 4 weeks, with assessments every Friday. Materials are provided digitally.",
+          "The intern training program runs for 3 weeks, Monday through Thursday from 9:00 AM to 5:00 PM. Fridays are for review and practice. Sessions alternate between classroom training (6th floor) and hands-on labs (Tech Center).",
+          "Your technical training follows this schedule: Week 1 - Fundamentals (daily, 9:00 AM - 4:00 PM); Week 2 - Specialized tracks (based on your role); Week 3 - Project-based learning. All materials will be available on the learning portal."
+        ]
+      },
+      {
+        "tag": "training_content",
+        "patterns": [
+          "What will I learn in training",
+          "Training topics",
+          "Training curriculum",
+          "Training modules",
+          "What's covered in training",
+          "Technical skills taught",
+          "Soft skills training",
+          "Training program content",
+          "Learning objectives",
+          "Skills development in training",
+          "What to expect from training",
+          "Training assessment methods",
+          "Training certification",
+          "Post-training expectations",
+          "Training outcomes"
+        ],
+        "responses": [
+          "Your training covers: Technical skills (programming languages, development tools, company frameworks), soft skills (communication, teamwork), company processes, and project methodologies (Agile, Scrum).",
+          "The intern training curriculum includes: Technical foundations relevant to your role, company systems and tools, industry best practices, project management methodologies, and professional development skills.",
+          "Training content includes: Week 1 - Core technologies and company systems; Week 2 - Role-specific technical skills; Week 3 - Project work and soft skills; Week 4 - Security protocols and best practices.",
+          "You'll learn both technical and professional skills during training. Technical topics include our tech stack, development environment, and quality standards. Professional development covers communication, time management, and project collaboration.",
+          "The training program teaches you our technical ecosystem including languages, frameworks, and tools specific to your role. You'll also learn about our development process, teamwork expectations, and industry standards we follow."
+        ]
+      },
+      {
+        "tag": "mentor_assignment",
+        "patterns": [
+          "Who is my mentor",
+          "Do I get a mentor",
+          "Mentorship program",
+          "How does mentoring work",
+          "When do I meet my mentor",
+          "Mentor responsibilities",
+          "What should I ask my mentor",
+          "How often do I meet with mentor",
+          "Mentor assignment process",
+          "Can I choose my mentor",
+          "Mentor relationship expectations",
+          "What if mentor relationship doesn't work",
+          "Mentor feedback process",
+          "Mentor and intern activities",
+          "Is mentoring mandatory"
+        ],
+        "responses": [
+          "You'll be assigned a mentor during your first week. They will be a senior team member who will meet with you weekly to provide guidance, answer questions, and help with your professional development.",
+          "Our mentorship program pairs each intern with an experienced professional in their field. Your mentor will be introduced on day three. You'll have scheduled weekly check-ins and can reach out to them anytime for support.",
+          "Mentors are assigned based on your role and career interests. You'll meet your mentor during the first week. The relationship includes weekly 30-minute sessions, project guidance, and career development discussions.",
+          "Each intern is matched with a mentor who has at least 3 years of experience. Mentors provide technical guidance, career advice, and help you navigate company culture. Meetings are typically biweekly with ad-hoc support as needed.",
+          "The mentorship program is a key part of our intern experience. Your mentor will be from your department but not your direct team. This provides perspective while allowing you to build broader relationships within the company."
+        ]
+      },
+      {
+        "tag": "team_structure",
+        "patterns": [
+          "What team am I on",
+          "Tell me about my team",
+          "Team structure",
+          "Who's in my team",
+          "Who will I work with",
+          "Who is my manager",
+          "Team members",
+          "Department organization",
+          "Team hierarchy",
+          "Project team setup",
+          "Who do I report to",
+          "Team roles and responsibilities",
+          "How are teams organized",
+          "Team collaboration model",
+          "Who leads my team"
+        ],
+        "responses": [
+          "You'll be informed about your specific team on your first day. Our teams typically consist of 6-8 members including a Team Lead, Senior Developers, Engineers, and other specialists relevant to the project.",
+          "Our teams are organized by project and technology focus. Each team has a Manager, Tech Lead, Senior Engineers, Engineers, and junior members. You'll receive your team assignment and organizational chart during orientation.",
+          "TechInnovate operates with Agile teams of 5-9 members. Each team includes a Product Owner, Scrum Master, and various technical roles. Your team assignment will be shared during your first day based on your skills and our current needs.",
+          "Teams at TechInnovate are cross-functional with developers, QA specialists, UX designers, and business analysts. You'll be assigned to a team aligned with your skills and learning objectives, and introduced to them during your first week.",
+          "You'll join one of our product-focused teams. Each team has a manager, tech lead, and specialists across different areas. Teams meet daily for stand-ups and work collaboratively while providing mentorship to newer members like yourself."
+        ]
+      },
+      {
+        "tag": "project_assignment",
+        "patterns": [
+          "What project will I work on",
+          "Project assignment",
+          "Will I get my own project",
+          "How are projects assigned",
+          "When do I start project work",
+          "Project expectations for interns",
+          "Project duration",
+          "Can I choose my project",
+          "How complex are intern projects",
+          "Project deliverables",
+          "Project timeline",
+          "Will I work on real projects",
+          "Project selection process",
+          "Project scope for interns",
+          "Multiple or single project"
+        ],
+        "responses": [
+          "Interns are assigned to actual company projects based on business needs and your skills. You'll start with smaller tasks and gradually take on more responsibility as you demonstrate capabilities.",
+          "You'll be assigned to a project after completing your initial training (about 3 weeks). Projects are selected to match your skills while providing learning opportunities. Most interns work on one main project with occasional support tasks.",
+          "Project assignments happen after the first month. You'll work on real client or internal projects under supervision. Assignments consider your technical skills, career interests, and our business priorities.",
+          "You'll contribute to ongoing projects rather than having a separate intern project. This gives you exposure to real-world development practices. Your specific responsibilities will grow as you demonstrate proficiency.",
+          "Project assignments are made in week 4 after assessing your strengths. You'll join an existing team working on active projects. Interns typically focus on discrete components with clear deliverables while being mentored by senior team members."
+        ]
+      },
+      {
+        "tag": "performance_evaluation",
+        "patterns": [
+          "How is my performance evaluated",
+          "Performance review process",
+          "Intern evaluation criteria",
+          "When are performance reviews",
+          "How often will I get feedback",
+          "What metrics are used for evaluation",
+          "Who evaluates my performance",
+          "Is there a final evaluation",
+          "How do I know if I'm doing well",
+          "Performance rating system",
+          "Feedback sessions",
+          "Performance improvement process",
+          "Will I get written evaluations",
+          "Do evaluations affect hiring chances",
+          "Self-assessment in evaluations"
+        ],
+        "responses": [
+          "Interns receive feedback in three forms: weekly check-ins with your supervisor, a mid-internship formal review, and a final evaluation. We assess technical skills, problem-solving ability, communication, and teamwork.",
+          "Your performance is evaluated through a combination of project contributions, skills development, and professional behavior. You'll have formal reviews at the midpoint and end of your internship, plus ongoing feedback from your mentor.",
+          "We evaluate interns based on technical competence, learning ability, quality of work, communication skills, and teamwork. Your supervisor provides informal weekly feedback, and there are formal reviews at 6 weeks and at completion.",
+          "Performance evaluation includes project deliverables quality, technical growth, collaboration effectiveness, and professional conduct. You'll receive continuous feedback plus structured evaluations at the midpoint and end of your internship.",
+          "Your evaluation is based on both technical performance and soft skills. Metrics include code quality, problem-solving approach, meeting deadlines, communication clarity, and team contribution. Feedback is provided continuously with formal documentation mid-term and at completion."
+        ]
+      },
+      {
+        "tag": "feedback_process",
+        "patterns": [
+          "How do I give feedback",
+          "Feedback channels",
+          "Can I provide suggestions",
+          "How to suggest improvements",
+          "Process for sharing ideas",
+          "Who do I give feedback to",
+          "Anonymous feedback options",
+          "Feedback on training program",
+          "How to report issues",
+          "Constructive feedback process",
+          "Suggestion box equivalent",
+          "Feedback on mentorship",
+          "How is feedback handled",
+          "Regular feedback opportunities",
+          "Improvement suggestions protocol"
+        ],
+        "responses": [
+          "We welcome feedback through multiple channels: direct discussions with your supervisor, anonymous surveys sent monthly, our ideas platform on the intranet, and formal feedback sessions at the end of training modules.",
+          "You can provide feedback through your 1-on-1s with your manager, our quarterly engagement surveys, the #suggestions channel on Slack, or by emailing ideas@techinnovate.com. We value your input on improving our processes.",
+          "Feedback channels include: regular check-ins with your mentor, the intern feedback form on the HR portal, anonymous suggestion box in the break room, and the end-of-program retrospective session.",
+          "TechInnovate encourages open communication. Share feedback directly with your manager during weekly 1-on-1s, through our quarterly pulse surveys, or via the Innovation Portal where you can submit improvement ideas for any process.",
+          "We have several feedback mechanisms: direct conversation with managers, our open-door policy with HR, digital suggestion form on the intranet, monthly town halls with Q&A sessions, and anonymous quarterly surveys."
+        ]
+      },
+      {
+        "tag": "probation_period",
+        "patterns": [
+          "Is there a probation period",
+          "Probation policy",
+          "How long is probation",
+          "What happens during probation",
+          "Probation evaluation",
+          "Can I be dismissed during probation",
+          "Probation period expectations",
+          "Probation review process",
+          "What comes after probation",
+          "Passing probation requirements",
+          "Is the internship a probation",
+          "Probation period length",
+          "Standards during probation",
+          "Probation extension possibility",
+          "Notice period during probation"
+        ],
+        "responses": [
+          "For interns transitioning to full-time roles, there's a 3-month probation period. During this time, you'll have monthly performance discussions with your manager and a formal review at the end of the period.",
+          "The internship itself serves as an evaluation period. If you receive a full-time offer afterward, you'll have a standard 3-month probation period with regular feedback and a final assessment.",
+          "Our internship program doesn't have a formal probation period, but your performance is continually evaluated. For those who convert to permanent roles, there's a standard 90-day probation with regular check-ins.",
+          "The entire internship can be considered an evaluation period. Your performance throughout determines future opportunities. If hired permanently, you'll have a standard 3-month probation period with clear objectives.",
+          "We don't have a probation period specifically for interns, but rather continuous evaluation throughout your program. Performance feedback is provided regularly to help you develop and potentially secure a permanent position."
+        ]
+      },
+      {
+        "tag": "intern_to_fulltime",
+        "patterns": [
+          "Can interns become full-time employees",
+          "Path from intern to employee",
+          "Chances of getting hired after internship",
+          "Internship to job conversion",
+          "How many interns get job offers",
+          "Full-time opportunities after internship",
+          "What increases chances of being hired",
+          "When are hiring decisions made",
+          "Return offer process",
+          "Requirements for full-time conversion",
+          "Is there guaranteed employment after internship",
+          "Factors in full-time hiring decisions",
+          "Success rate for intern conversion",
+          "When do I know if I get a job offer",
+          "Entry-level hiring from internship program"
+        ],
+        "responses": [
+          "Many of our full-time employees started as interns. Conversion depends on your performance, business needs, and cultural fit. Approximately 70% of our interns receive full-time offers after program completion.",
+          "We designed our internship program as a pipeline for full-time talent. Conversion decisions are based on your performance, team feedback, and available positions. Last year, about 65% of interns received return offers.",
+          "TechInnovate values developing talent internally. Intern-to-employee conversion is based on performance evaluations, project contributions, and business needs. Hiring decisions are typically communicated in the final two weeks of your internship.",
+          "We have a strong track record of hiring interns – about 75% receive full-time offers. Your manager and mentor will discuss your performance and potential career paths at TechInnovate during your final evaluation.",
+          "The internship is essentially a comprehensive interview process. High performers who demonstrate technical skills, cultural alignment, and growth potential are considered for available positions. Approximately 70% of our entry-level positions are filled by former interns."
+        ]
+      },
+      {
+        "tag": "salary_compensation",
+        "patterns": [
+          "What's the salary",
+          "How much do interns get paid",
+          "Intern compensation",
+          "When do we get paid",
+          "Payment schedule",
+          "Direct deposit information",
+          "Payment methods",
+          "Salary details",
+          "Are interns paid",
+          "Stipend information",
+          "Compensation package",
+          "Pay frequency",
+          "Payroll process",
+          "Tax deductions from salary",
+          "Salary negotiation"
+        ],
+        "responses": [
+          "Interns are paid biweekly with direct deposit to your bank account. The specific compensation depends on your education level and role. Payment details will be discussed during your HR onboarding.",
+          "TechInnovate offers competitive intern compensation based on education level and technical skills. Payment is issued biweekly on Fridays. Your offer letter contains your specific compensation information.",
+          "Intern compensation includes a biweekly salary plus performance bonuses for exceptional contributions. Payments are processed every other Friday. Please submit your banking details during onboarding for direct deposit setup.",
+          "Our interns receive monthly compensation deposited directly to their bank accounts on the last working day of each month. The amount varies by department and experience level as detailed in your offer letter.",
+          "Interns are compensated biweekly through direct deposit. Your first payment will arrive after completing your first two weeks. Deductions include applicable taxes based on your tax forms submitted during onboarding."
+        ]
+      },
+      {
+        "tag": "benefits",
+        "patterns": [
+          "What benefits do interns get",
+          "Health insurance for interns",
+          "Do interns get benefits",
+          "Intern perks",
+          "Transportation benefits",
+          "Meal benefits",
+          "Wellness programs for interns",
+          "Professional development benefits",
+          "Learning stipend",
+          "Technology stipend",
+          "Remote work equipment",
+          "Gym membership",
+          "Healthcare coverage",
+          "Financial benefits",
+          "Work-life balance benefits"
+        ],
+        "responses": [
+          "Intern benefits include: daily lunch allowance, transportation stipend, access to learning platforms, wellness programs, and company events. Interns working more than 6 months may qualify for health insurance.",
+          "As an intern, you receive: meal vouchers, transportation allowance, access to our gym and wellness center, professional development budget, and invitations to networking events and workshops.",
+          "TechInnovate provides interns with transit subsidies, daily catered lunches, access to learning platforms, equipment for remote work days, wellness program participation, and attendance at professional conferences.",
+          "Intern benefits include: commuter assistance program, food in our cafeteria, access to technical training resources, mentorship program, participation in hackathons with prizes, and invitation to all company social events.",
+          "Benefits for interns include: commuting allowance, catered meals, professional development opportunities, equipment for work purposes, access to company facilities including fitness center, and mental wellness resources."
+        ]
+      },
+      {
+        "tag": "time_off",
+        "patterns": [
+          "How do I request time off",
+          "Vacation policy for interns",
+          "Sick leave policy",
+          "Time off request process",
+          "Paid time off for interns",
+          "How many vacation days",
+          "Do interns get holidays off",
+          "Taking a day off procedure",
+          "Leave policy",
+          "Holiday schedule",
+          "Unpaid leave options",
+          "Emergency time off",
+          "Doctor appointments during work",
+          "Can I work extra to take time off later",
+          "Attendance policy"
+        ],
+        "responses": [
+          "Interns accrue 1 day of PTO per month. Request time off through the HR portal with at least 1 week's notice for planned absences. Sick days require notification to your manager as soon as possible. All company holidays are paid time off.",
+          "For time off, submit requests through the HR system at least 5 business days in advance. Interns receive 1 day of PTO per month of service. Sick leave is separate and requires manager notification. All national holidays are observed.",
+          "Time off requests should be submitted through Workday with minimum 1-week notice and require manager approval. Interns receive 5 PTO days for a 6-month internship. Sick days are not counted against PTO when accompanied by notification.",
+          "To request time off, use the Time-Off tab in the HR portal. Provide at least 5 business days' notice for planned absences. Interns receive prorated PTO based on internship length. For sudden illness, notify your manager directly.",
+          "Interns are eligible for PTO after 30 days. Request time off through the HR system at least one week in advance. For sick days, message your manager and team in the morning. Medical appointments should be scheduled outside work hours when possible."
+        ]
+      },
+      {
+        "tag": "workplace_location",
+        "patterns": [
+          "Where is the office located",
+          "Office address",
+          "How do I get to the office",
+          "Office location",
+          "Directions to office",
+          "Public transportation to office",
+          "Parking at the office",
+          "Is there parking available",
+          "Office building details",
+          "Which floor is the office on",
+          "Office entry instructions",
+          "Building access information",
+          "Office neighborhood",
+          "Multiple office locations",
+          "Map to office"
+        ],
+        "responses": [
+          "Our main office is located at 123 Tech Avenue, San Francisco, CA 94107. We occupy floors 10-15. The nearest public transit is Montgomery Street BART station (0.5 miles). Limited parking is available in the building garage for $25/day.",
+          "TechInnovate headquarters is at 555 Innovation Boulevard, Suite 400, Boston, MA 02110. We're a 7-minute walk from South Station. Building access requires your badge after 6 PM and on weekends. Visitor parking validation is available at reception.",
+          "Our office is located in the Tech Center at 789 Digital Drive, Austin, TX 78701. We're on the 5th floor. Bus routes 7 and 20 stop directly in front. Employee parking is available in the adjacent garage with your access badge.",
+          "The TechInnovate campus is at 456 Enterprise Way, Seattle, WA 98101. We have three buildings (A, B, and C). Most interns work in Building B. Employee parking is free with your badge, and we're accessible via the Blue Line Metro (Enterprise Station).",
+          "Our office is located at 333 Technology Park, New York, NY 10011, on floors 15-18. The closest subway stations are 23rd St (A,C,E lines) and 14th St (1,2,3 lines). The building has a bike storage room. Visitor access requires pre-registration 24 hours in advance."
+        ]
+      },
+      {
+        "tag": "equipment_provision",
+        "patterns": [
+          "What equipment will I get",
+          "Do interns get laptops",
+          "Company provided equipment",
+          "When do I get my laptop",
+          "Computer specifications",
+          "Is there a phone provided",
+          "Equipment return policy",
+          "Can I choose my equipment",
+          "Do I need to bring my own laptop",
+          "Software provided",
+          "Setting up work equipment",
+          "Hardware support",
+          "Lost equipment policy",
+          "Equipment for remote work",
+          "Additional accessories provided"
+        ],
+        "responses": [
+          "All interns receive a company laptop (MacBook Pro or Dell XPS 15 based on role requirements) on their first day. Standard peripherals include a monitor, keyboard, mouse, and headset. Software is pre-installed based on your team's stack.",
+          "You'll be provided with a laptop appropriate for your role, an external monitor, keyboard, mouse, and noise-cancelling headphones. Equipment will be ready on your first day, and our IT team will help with setup.",
+          "TechInnovate provides all necessary equipment: laptop (MacBook Pro for design/development roles, Dell for others), 24\" monitor, keyboard, mouse, and headset. Additional accessories can be requested through your manager.",
+          "You'll receive a complete workstation setup including a laptop, docking station, dual monitors, keyboard, mouse, and headset. Equipment is distributed during day one orientation, along with instructions for accessing necessary software.",
+          "We provide laptops to all interns (choice between Mac and Windows based on role). Your workspace will have a dock, monitor, keyboard, mouse, and headset. For remote work days, you can take the laptop and portable accessories home."
+        ]
+      },
+      {
+        "tag": "software_access",
+        "patterns": [
+          "What software will I use",
+          "Software access",
+          "How do I get software licenses",
+          "Required applications",
+          "Development environment",
+          "When do I get system access",
+          "Software request process",
+          "Company tools and platforms",
+          "Technical stack",
+          "Development tools",
+          "Software onboarding",
+          "IT system access",
+          "Software training",
+          "Can I install my own software",
+          "Software policy"
+        ],
+        "responses": [
+          "Your laptop comes pre-installed with standard software. Role-specific tools will be available through our software center. Access to systems is granted progressively during your first week after completing relevant security training.",
+          "Our standard development environment includes VS Code, Git, Docker, and collaboration tools like Slack and Microsoft 365. Additional software requests are submitted through the IT portal after manager approval.",
+          "You'll receive access to our standard software suite (productivity, communication, and collaboration tools) on day one. Development tools and environments are set up during technical onboarding on days 2-3. Additional software can be requested via the IT help desk.",
+          "TechInnovate provides all necessary software licenses for your role. Our core stack includes Azure/AWS cloud services, Git, Jira, Confluence, and role-specific development environments. Access credentials will be provided during your first week.",
+          "Your equipment comes with standard software installed. Our IT team will help you set up access to necessary systems during onboarding. Development environments are standardized by team, and you'll receive specific access based on your project needs."
+        ]
+      },
+      {
+        "tag": "email_access",
+        "patterns": [
+          "How do I access my email",
+          "Email setup",
+          "Company email address",
+          "Email login details",
+          "When do I get email access",
+          "Email client information",
+          "Setting up email on phone",
+          "Email signature format",
+          "Email best practices",
+          "Email etiquette",
+          "Out of office email settings",
+          "Email groups and lists",
+          "Email storage limits",
+          "Company directory access",
+          "Email for internal communication"
+        ],
+        "responses": [
+          "You'll receive your company email (firstname.lastname@techinnovate.com) on your first day. Access is through Outlook (desktop or web). Our IT team will help you set up email on your devices during onboarding.",
+          "Email credentials will be provided during day one orientation. We use Microsoft 365 for email, accessible via Outlook or webmail. Your email signature template will be shared by the communications team.",
+          "Your TechInnovate email address will be ready on your first day. You can access it through Outlook on your company laptop or via webmail. Two-factor authentication is required for all email access.",
+          "Email setup happens on day one. Your address will be firstname.lastname@techinnovate.com. We use Gmail for Business, accessible on your laptop and mobile devices. Please follow our email signature guidelines shared during orientation.",
+          "You'll get your company email during IT onboarding on your first day. Our standard is firstname.lastname@techinnovate.com. We use Microsoft 365, and your account gives you access to email, calendar, Teams, and other collaboration tools."
+        ]
+      },
+      {
+        "tag": "communication_tools",
+        "patterns": [
+          "What communication tools do you use",
+          "How do teams communicate",
+          "Chat applications used",
+          "Video conferencing platforms",
+          "Internal communication channels",
+          "Is Slack used",
+          "Microsoft Teams access",
+          "Communication best practices",
+          "Project communication tools",
+          "Remote communication tools",
+          "How to contact team members",
+          "Communication platforms",
+          "Team collaboration tools",
+          "Document sharing platforms",
+          "Virtual meeting etiquette"
+        ],
+        "responses": [
+          "We use Slack for instant messaging, Microsoft Teams for video meetings, Outlook for email, and Confluence for documentation. Project teams often use their own channels. Communication guidelines will be shared during orientation.",
+          "Our primary communication tools are Slack (daily team interactions), Zoom (video meetings), Outlook (formal communications), and Confluence (knowledge sharing). All tools will be set up on your laptop during onboarding.",
+          "TechInnovate uses Microsoft Teams for chat and meetings, Outlook for email, SharePoint for document collaboration, and Jira for project tracking. Your team may have additional tools based on project needs.",
+          "We communicate primarily through Slack (team chats and quick updates), Zoom (virtual meetings), Gmail (formal communications), and Notion (documentation and knowledge base). You'll receive access to all platforms on day one.",
+          "Our collaboration stack includes Slack (instant messaging), Google Meet (video calls), Asana (project management), and Google Workspace (document collaboration). Your accounts will be created before your start date."
+        ]
+      },
+      {
+        "tag": "security_protocols",
+        "patterns": [
+          "Security policies",
+          "Password requirements",
+          "Security training",
+          "Data protection policies",
+          "Security best practices",
+          "Two-factor authentication",
+          "VPN access",
+          "Security clearance",
+          "Confidentiality agreements",
+          "Security badge access",
+          "Reporting security concerns",
+          "Clean desk policy",
+          "Security for remote work",
+          "Device encryption",
+          "Security compliance"
+        ],
+        "responses": [
+          "Security is paramount at TechInnovate. You'll complete mandatory security training during your first week. We use two-factor authentication for all systems, have a clear desk policy, and require complex passwords changed quarterly.",
+          "Our security protocols include mandatory security awareness training, two-factor authentication for all systems, device encryption, VPN for remote access, and strict data classification guidelines. Details will be covered in security orientation.",
+          "TechInnovate security includes: required complex passwords (changed every 90 days), two-factor authentication, device encryption, secure VPN for remote work, clean desk policy, and regular security training updates.",
+          "You'll learn about our comprehensive security program during orientation. Key aspects include mandatory security training, two-factor authentication, data classification standards, regulated access to sensitive information, and proper reporting channels for concerns.",
+          "Security is a top priority. All interns must complete security training in week one. Our protocols include two-factor authentication, encrypted devices, secure network access, clean desk policy, and quarterly security refresher courses."
+        ]
+      },
+      {
+        "tag": "internet_access",
+        "patterns": [
+          "WiFi access",
+          "Internet connection details",
+          "How to connect to WiFi",
+          "Network access",
+          "Internet restrictions",
+          "WiFi password",
+          "Guest WiFi",
+          "Internet speed",
+          "Network troubleshooting",
+          "Can I use personal devices on WiFi",
+          "VPN for internet access",
+          "WiFi coverage in office",
+          "Internet for remote work",
+          "Internet usage policy",
+          "Network security"
+        ],
+        "responses": [
+          "Office WiFi details will be provided on your first day. We have two networks: TI-Staff (for company devices) and TI-Guest (for personal devices). Company network requires certificate authentication set up by IT.",
+          "You'll receive WiFi access during IT orientation. Our corporate network (TechInnovate-Secure) is for work devices only and requires your company credentials. Guest WiFi is available for personal devices with a rotating password.",
+          "WiFi connection details are in your welcome packet. Corporate devices automatically connect to our main network. For remote work, you'll need to use our VPN service, which will be configured on your laptop.",
+          "Our office has full WiFi coverage with TechInnovate-Corporate (for company devices) and TechInnovate-Guest networks. Network credentials will be provided during onboarding. Internet usage is monitored as per our acceptable use policy.",
+          "WiFi access is provided on day one. Company devices connect to our secured network automatically. Guest WiFi is available for personal devices. When working remotely, always use the company VPN for secure access to internal resources."
+        ]
+      },
+      {
+        "tag": "office_facilities",
+        "patterns": [
+          "What facilities are available",
+          "Office amenities",
+          "Is there a cafeteria",
+          "Break room facilities",
+          "Gym or fitness center",
+          "Recreation areas",
+          "Conference room booking",
+          "Phone booth availability",
+          "Quiet work spaces",
+          "Collaborative areas",
+          "Kitchen facilities",
+          "Printing services",
+          "Storage for personal items",
+          "Shower facilities",
+          "Bike storage"
+        ],
+        "responses": [
+          "Our office features an open-plan workspace with bookable meeting rooms, phone booths for private calls, a fully stocked kitchen, game room, on-site gym, and rooftop terrace. The cafeteria serves breakfast and lunch daily.",
+          "Facilities include collaborative work areas, quiet focus rooms, fully equipped kitchen, micro-market with snacks and drinks, fitness center with showers, bike storage, and dedicated spaces for team events and social activities.",
+          "Our campus includes multiple meeting spaces, phone booths, wellness room, fully stocked kitchen, subsidized cafeteria, fitness center, game room, and outdoor seating areas. All facilities can be accessed with your badge.",
+          "Office amenities include hot-desk and dedicated workspaces, conference rooms (bookable via the office app), phone booths, relaxation areas, fully stocked kitchen, in-house barista, and wellness room. The building also offers a fitness center and bike storage.",
+          "TechInnovate's office features modern workspaces, focus booths, collaboration zones, free barista coffee, casual meeting areas, game room, meditation room, and a cafeteria with subsidized meals. Building amenities include a gym and shower facilities."
+        ]
+      },
+      {
+        "tag": "meal_options",
+        "patterns": [
+          "Food options at work",
+          "Is lunch provided",
+          "Cafeteria information",
+          "Meal subsidies",
+          "Are there free snacks",
+          "Lunch break duration",
+          "Nearby food options",
+          "Dietary accommodations",
+          "Coffee and beverages",
+          "Kitchen facilities for food",
+          "Food delivery policy",
+          "Team lunch events",
+          "Breakfast options",
+          "Microwaves and refrigerators",
+          "Catered meals"
+        ],
+        "responses": [
+          "Our office has a subsidized cafeteria serving breakfast and lunch with options for various dietary needs. Kitchen areas on each floor have coffee, tea, and snacks. Microwaves and refrigerators are available for bringing your own meals.",
+          "TechInnovate provides free snacks, coffee, and tea. Our in-house café offers subsidized breakfast and lunch options. Microkitchens throughout the office have refrigerators and microwaves. We accommodate all dietary restrictions.",
+          "We offer a fully stocked kitchen with snacks, drinks, coffee, and tea. Lunch is catered three times per week. On other days, there's a subsidized cafeteria and numerous restaurants within walking distance.",
+          "Food options include our on-site cafeteria (subsidized pricing for employees), free snacks and beverages in break areas, and team lunch ordered in on Fridays. Several restaurants and cafes are within a 5-minute walk.",
+          "TechInnovate provides complimentary breakfast items, snacks, and beverages daily. Lunch is either subsidized in our cafeteria or a $15 daily allowance through our meal benefit program. All kitchens have microwaves and refrigerators."
+        ]
+      },
+      {
+        "tag": "transportation_benefits",
+        "patterns": [
+          "Transportation benefits",
+          "Commuter benefits",
+          "Public transit subsidy",
+          "Parking benefits",
+          "Bike to work benefits",
+          "Commuter assistance",
+          "Transit pass program",
+          "Shuttle service",
+          "Carpool program",
+          "Commuter reimbursement",
+          "EV charging stations",
+          "Transportation stipend",
+          "Alternative commute incentives",
+          "Pre-tax commuter benefits",
+          "Rideshare benefits"
+        ],
+        "responses": [
+          "TechInnovate offers commuter benefits including pre-tax transit passes, subsidized parking ($100/month), a shuttle from major transit hubs, secure bike storage with showers, and EV charging stations in our garage.",
+          "Our transportation benefits include a monthly transit subsidy ($150), discounted parking, bike storage with repair station, end-of-trip facilities (showers/lockers), and a carpooling matching program with preferred parking.",
+          "We provide a $200 monthly transportation allowance usable for public transit, rideshare services, or parking. Additional benefits include secure bike storage, on-site showers, and a company shuttle from main transit stations.",
+          "Transportation perks include pre-tax transit benefits, $10/day toward ridesharing, secure bike parking with repair tools, preferred carpool parking, and EV charging stations. We also offer a hybrid work schedule to reduce commuting.",
+          "TechInnovate covers public transportation costs up to $175/month, offers discounted parking passes, provides secure bike storage and shower facilities, and has a company shuttle from regional transit centers. Electric vehicle charging stations are available at no cost."
+        ]
+      },
+      {
+        "tag": "health_safety",
+        "patterns": [
+          "Health and safety protocols",
+          "Emergency procedures",
+          "First aid locations",
+          "Fire evacuation routes",
+          "Health and safety training",
+          "Accident reporting",
+          "Safety equipment",
+          "Emergency contacts",
+          "Building security measures",
+          "Safety certifications",
+          "Workplace hazards",
+          "AED locations",
+          "Safety committee",
+          "Safety drills",
+          "COVID protocols"
+        ],
+        "responses": [
+          "Safety orientation occurs on day one, covering emergency exits, assembly points, first aid locations, and reporting procedures. Each floor has designated emergency wardens, first aid kits, and AED devices.",
+          "Our health and safety protocols include mandatory safety training, monthly fire drills, clearly marked emergency exits, first aid stations on every floor, and a detailed emergency response plan available on the intranet.",
+          "TechInnovate prioritizes workplace safety with comprehensive emergency protocols, designated safety wardens on each floor, first aid trained staff, monthly safety drills, and 24/7 security personnel at building entrances.",
+          "Safety measures include badge-required access, security personnel, visitor management system, emergency evacuation plans (posted throughout the building), first aid stations, and regular safety drills. All incidents should be reported immediately.",
+          "You'll receive health and safety training during onboarding covering emergency protocols, evacuation routes, assembly points, incident reporting procedures, and location of safety equipment. We conduct quarterly emergency drills and have first aid certified staff on each floor."
+        ]
+      },
+      {
+        "tag": "it_support",
+        "patterns": [
+          "IT support contact",
+          "How to get tech help",
+          "Computer problems",
+          "Software issues help",
+          "IT help desk",
+          "Password reset process",
+          "Technical support",
+          "Report IT issues",
+          "IT ticket system",
+          "Software troubleshooting",
+          "Hardware replacement",
+          "IT service desk hours",
+          "Tech support for remote work",
+          "Emergency IT support",
+          "IT onboarding"
+        ],
+        "responses": [
+          "IT support is available through multiple channels: the help desk portal, email (itsupport@techinnovate.com), phone (ext. 5555), or in person at the IT support center on the 2nd floor. Support hours are 8 AM to 6 PM weekdays.",
+          "For IT issues, submit a ticket through the IT Portal on the intranet. For urgent matters, call the help desk at extension 2000 or email 911@techinnovate.com. Remote support is available 24/7 for critical issues.",
+          "Our IT team provides support through the ServiceNow portal, email (helpdesk@techinnovate.com), or by phone (x4357). Walk-up support is available at the Tech Bar on the 3rd floor during business hours (8 AM - 5 PM).",
+          "IT support can be reached through: the IT Support app on your desktop, Slack channel #it-help, email (support@techinnovate.com), or phone (ext. 8888). The service desk is staffed Monday-Friday, 7 AM to 7 PM.",
+          "For technical support, submit a ticket through the IT Support Portal or contact the help desk at extension 1234. For urgent issues that impact your work, use the #it-urgent Slack channel. Remote support is available for work-from-home days."
+        ]
+      },
+      {
+        "tag": "employee_resource_groups",
+        "patterns": [
+          "Employee resource groups",
+          "ERGs available",
+          "Diversity groups",
+          "Special interest groups",
+          "Community groups",
+          "Women in tech group",
+          "LGBTQ+ group",
+          "Cultural groups",
+          "How to join ERGs",
+          "Employee networks",
+          "Affinity groups",
+          "Professional development groups",
+          "Networking groups",
+          "Mentorship groups",
+          "Social groups at work"
+        ],
+        "responses": [
+          "TechInnovate has several ERGs including Women in Tech, Pride Alliance, Cultural Diversity Network, Green Team, Veterans Group, and Parents Network. These groups host events, mentoring, and professional development opportunities. All interns are welcome to join.",
+          "Our ERGs include Women@TechInnovate, Pride, Black Professionals Network, Asian Network, Hispanic/Latino Network, Abilities (disability advocacy), Veterans, and Green Team. Information about joining will be shared during orientation.",
+          "We have active employee resource groups for women in technology, LGBTQ+ employees, various cultural and ethnic groups, accessibility advocates, veterans, and environmental sustainability. Each hosts regular events and welcomes intern participation.",
+          "TechInnovate's ERGs include Women in Innovation, Pride Alliance, Black Excellence Network, Asian Professional Network, LatinX Collective, Ability Alliance, Parents Group, and Veterans Network. Join through the Community portal on our intranet.",
+          "Our employee resource groups cover various dimensions of diversity including gender, ethnicity, sexual orientation, abilities, and professional interests. ERGs host monthly events, mentorship programs, and community outreach activities. All are welcome to participate."
+        ]
+      },
+      {
+        "tag": "social_events",
+        "patterns": [
+          "Company social events",
+          "Team building activities",
+          "Office parties",
+          "Social calendar",
+          "After work events",
+          "Happy hours",
+          "Company celebrations",
+          "Team outings",
+          "Social activities",
+          "Networking events",
+          "Holiday parties",
+          "Company traditions",
+          "Intern social events",
+          "Department gatherings",
+          "Community involvement"
+        ],
+        "responses": [
+          "TechInnovate has a vibrant social calendar including monthly team happy hours, quarterly company celebrations, annual holiday party, and summer picnic. Interns have dedicated social events and are welcome at all company gatherings.",
+          "We organize various social activities: weekly team lunches, monthly company happy hours, quarterly outings, tech talks, volunteer days, and special celebrations. There's a dedicated intern mixer in the first month of your program.",
+          "Social events include weekly game nights, monthly team celebrations, quarterly all-hands meetings followed by happy hours, annual company retreat, and holiday festivities. The intern program features dedicated networking events with executives.",
+          "Our social calendar includes Lunch & Learn sessions, monthly happy hours, tech talks, hackathons, volunteer activities, and seasonal celebrations. Interns have a special social budget for team-building activities organized by the intern committee.",
+          "TechInnovate hosts regular social events including weekly department lunches, monthly company gatherings, quarterly celebrations, Hackathon weekends, volunteer opportunities, and annual holiday festivities. There's also a special intern network with dedicated events."
+        ]
+      },
+      {
+        "tag": "professional_development",
+        "patterns": [
+          "Professional development opportunities",
+          "Learning resources",
+          "Training courses available",
+          "Skill development",
+          "Career growth opportunities",
+          "Online learning platforms",
+          "Certification programs",
+          "Conference attendance",
+          "Learning budget",
+          "Technical workshops",
+          "Lunch and learns",
+          "Mentorship programs",
+          "Internal knowledge sharing",
+          "Professional growth",
+          "Industry events"
+        ],
+        "responses": [
+          "TechInnovate supports professional development through our learning platform (Udemy Business access), weekly tech talks, monthly workshops, conference attendance opportunities, and a personal learning budget of $1,000 annually.",
+          "We invest in your growth through LinkedIn Learning and Pluralsight subscriptions, internal workshops, lunch & learns, hackathons, and technical certifications relevant to your role. Interns can attend one industry conference during their term.",
+          "Professional development includes access to online learning platforms, weekly knowledge sharing sessions, technical workshops, guest speaker series, and certification preparation resources. Each intern has a $500 learning stipend.",
+          "We support your growth through various resources: learning platform subscriptions, internal technical workshops, external training opportunities, hackathons, and our Knowledge Hub. Interns are encouraged to pursue relevant certifications.",
+          "TechInnovate offers comprehensive development resources including Coursera, Udemy, and Pluralsight accounts, weekly tech talks, coding dojos, innovation time (10% of your schedule), mentorship programs, and conference attendance opportunities."
+        ]
+      },
+      {
+        "tag": "company_culture",
+        "patterns": [
+          "Company culture",
+          "Core values",
+          "Work culture",
+          "Company mission",
+          "Vision statement",
+          "Cultural principles",
+          "What's it like working here",
+          "Team dynamics",
+          "Work environment",
+          "Company values",
+          "Culture fit",
+          "Work-life balance",
+          "Company philosophy",
+          "Cultural expectations",
+          "Innovation culture"
+        ],
+        "responses": [
+          "TechInnovate's culture centers on innovation, collaboration, continuous learning, and work-life balance. Our core values are excellence, integrity, customer focus, innovation, and inclusivity. We maintain a transparent, open-door communication policy.",
+          "Our culture is defined by five core values: Innovation, Excellence, Integrity, Collaboration, and Client Success. We promote a flexible, inclusive environment where creative thinking and continuous learning are encouraged.",
+          "TechInnovate culture blends technical excellence with a supportive, inclusive environment. We value innovation, integrity, quality, customer focus, and sustainability. Our collaborative approach emphasizes both individual contribution and team success.",
+          "Our company culture prioritizes innovation, quality, accountability, respect, and customer focus. We maintain a flexible work environment that encourages creative thinking, calculated risk-taking, and continuous personal development.",
+          "TechInnovate's culture is built on transparency, innovation, collaboration, diversity, and excellence. We balance ambitious goals with a supportive environment. Work-life balance is important to us, as is continuous growth and learning."
+        ]
+      },
+      {
+        "tag": "diversity_inclusion",
+        "patterns": [
+          "Diversity initiatives",
+          "Inclusion programs",
+          "Diversity and inclusion",
+          "DEI commitment",
+          "How diverse is the company",
+          "Inclusive workplace",
+          "Diversity training",
+          "Equal opportunity policies",
+          "Gender diversity",
+          "Cultural diversity",
+          "Inclusive hiring practices",
+          "Accessibility accommodations",
+          "Unconscious bias training", 
+          "Diversity goals",
+          "Diversity metrics"
+        ],
+        "responses": [
+          "TechInnovate is committed to diversity, equity, and inclusion through targeted recruitment, unconscious bias training, diverse interview panels, mentorship programs, ERGs, and regular pay equity analysis.",
+          "Our DEI initiatives include diverse recruitment practices, inclusive leadership training, employee resource groups, mentorship programs, regular climate surveys, and transparent diversity metrics sharing. We have set specific diversity goals for intern-to-full-time conversion.",
+          "We foster diversity and inclusion through targeted hiring initiatives, inclusive leadership training, ERGs, accessibility standards, mentorship programs, and annual DEI goals. All employees complete unconscious bias training annually.",
+          "Diversity and inclusion are core priorities at TechInnovate. Our initiatives include diverse candidate slates, inclusive interview processes, cultural awareness training, multiple ERGs, mentorship programs, and accommodation policies for different needs.",
+          "TechInnovate's commitment to DEI includes diverse recruitment partnerships, inclusive interview training, regular pay equity analysis, accessibility standards, ERGs with executive sponsors, and allyship programs. We report diversity metrics annually."
+        ]
+      },
+      {
+        "tag": "performance_expectations",
+        "patterns": [
+          "Performance expectations",
+          "What's expected of interns",
+          "How am I evaluated",
+          "Performance standards",
+          "Success criteria",
+          "Performance metrics",
+          "What makes a successful intern",
+          "Key performance indicators",
+          "Evaluation criteria",
+          "Performance goals",
+          "Productivity expectations",
+          "Quality standards",
+          "Performance review process",
+          "Feedback frequency",
+          "Improvement plans"
+        ],
+        "responses": [
+          "Interns are evaluated on technical skills, learning ability, quality of work, communication, teamwork, and initiative. We set clear objectives in your first week and provide regular feedback through weekly check-ins and formal mid-point and final reviews.",
+          "Performance expectations include: mastering assigned technical skills, completing projects on time with quality results, professional communication, active participation in team activities, and demonstrating growth. Feedback is provided weekly by your mentor.",
+          "We expect interns to demonstrate technical competence, problem-solving abilities, effective communication, teamwork, and professional conduct. Your manager will establish specific goals during your first week and provide regular performance feedback.",
+          "Successful interns show technical aptitude, learning agility, quality work output, effective communication, collaboration skills, and proactive problem-solving. You'll have weekly check-ins with your mentor and formal reviews at the midpoint and end of your internship.",
+          "Performance expectations include: technical proficiency appropriate to your level, consistent quality of work, meeting deadlines, effective communication, collaboration, and continuous improvement. Your manager will set specific objectives and provide regular feedback."
+        ]
+      },
+      {
+        "tag": "code_of_conduct",
+        "patterns": [
+          "Code of conduct",
+          "Company rules",
+          "Professional behavior",
+          "Workplace guidelines",
+          "Ethical standards",
+          "Behavioral expectations",
+          "Professional conduct",
+          "Ethics policy",
+          "Conduct violations",
+          "Reporting misconduct",
+          "Disciplinary process",
+          "Acceptable behavior",
+          "Unacceptable behavior",
+          "Professional ethics",
+          "Values in practice"
+        ],
+        "responses": [
+          "Our Code of Conduct emphasizes integrity, respect, responsibility, and excellence. All employees must maintain confidentiality, avoid conflicts of interest, respect intellectual property, and treat everyone with dignity and respect.",
+          "TechInnovate's Code of Conduct covers professional behavior, ethical decision making, confidentiality, respect for diversity, conflict of interest avoidance, and proper use of company resources. All employees receive annual ethics training.",
+          "Our Code of Conduct establishes standards for professional behavior, ethical business practices, respect for colleagues, protection of company assets, and compliance with laws and regulations. Violations should be reported to HR or through our anonymous ethics hotline.",
+          "Our workplace guidelines promote respect, integrity, collaboration, and accountability. We expect professional communication, ethical behavior, confidentiality maintenance, and respect for diversity. All concerns should be reported to your manager or HR.",
+          "TechInnovate's Code of Conduct covers professional behavior, ethical standards, anti-harassment policies, confidentiality requirements, conflicts of interest, and appropriate use of company resources. All employees and interns must adhere to these guidelines."
+        ]
+      },
+      {
+        "tag": "reporting_structure",
+        "patterns": [
+          "Who do I report to",
+          "Reporting hierarchy",
+          "Management structure",
+          "Who is my supervisor",
+          "Chain of command",
+          "Team hierarchy",
+          "Who's my boss",
+          "Organizational structure",
+          "Department leadership",
+          "Team leadership",
+          "Direct manager",
+          "Reporting relationship",
+          "Leadership team",
+          "Company hierarchy",
+          "Department structure"
+        ],
+        "responses": [
+          "As an intern, you'll report directly to a Team Lead or Project Manager who oversees your daily work. You'll also have a relationship with the Internship Program Manager who monitors your overall experience and development.",
+          "Your reporting structure includes your direct supervisor (typically a senior team member), who reports to a Team Lead. The Team Lead reports to the Department Manager. You'll have regular interaction with all three during your internship.",
+          "Interns are assigned a direct supervisor who provides daily guidance and feedback. This supervisor reports to a Manager who oversees the broader team. You'll have weekly 1:1s with your supervisor and monthly check-ins with the manager.",
+          "You'll report to a Team Lead who oversees your projects and provides daily guidance. The Team Lead reports to a Department Manager. You'll also work with the Internship Coordinator who ensures your program experience meets expectations.",
+          "Your reporting structure includes a direct supervisor for daily work and mentoring, a department manager for broader guidance, and the internship program manager for program-specific concerns. You'll receive a detailed org chart during orientation."
+        ]
+      },
+      {
+        "tag": "networking_opportunities",
+        "patterns": [
+          "Networking opportunities",
+          "How to network internally",
+          "Meeting other teams",
+          "Executive exposure",
+          "Building connections",
+          "Internal networking events",
+          "Cross-team collaboration",
+          "Meeting senior leaders",
+          "Professional networking",
+          "Networking tips",
+          "Career connections",
+          "Relationship building",
+          "Industry networking",
+          "Shadowing opportunities",
+          "Informational interviews"
+        ],
+        "responses": [
+          "TechInnovate offers numerous networking opportunities including intern mixers, lunch & learns with executives, cross-department projects, mentorship programs, company-wide events, and encouraged informational interviews.",
+          "We facilitate networking through our intern cohort events, monthly tech talks, cross-functional projects, executive coffee chats, department showcases, and our internal community platform where you can join interest groups.",
+          "Networking opportunities include weekly intern lunches, monthly all-hands meetings, cross-team projects, executive AMA sessions, technical communities of practice, hackathons, and our digital collaboration platform.",
+          "Build your network through dedicated intern events, departmental presentations, cross-functional projects, executive roundtables, technical forums, ERG participation, and our open-door policy that encourages informational interviews.",
+          "TechInnovate promotes networking through formal events like our weekly tech talks and monthly mixers, as well as informal channels like lunch roulette, coffee chats, mentorship programs, and project collaborations across teams."
+        ]
+      }
+
+    ]
+    }
